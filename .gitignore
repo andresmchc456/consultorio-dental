@@ -1,9 +1,0 @@
-# Angular
-consultorio-dental/node_modules/
-consultorio-dental/.angular/
-consultorio-dental/dist/
-
-# Python / Backend
-backend-dental/venv/
-backend-dental/.env
-backend-dental/__pycache__/
